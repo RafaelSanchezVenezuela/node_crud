@@ -1,0 +1,15 @@
+version: '3.9'
+
+services:
+
+  product-service:
+
+    build: .
+
+    container_name: product-service
+
+    ports:
+      - "3001:3000"
+
+    env_file:
+      - .env
